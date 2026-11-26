@@ -1,0 +1,1 @@
+Download SetupToolkit.exe from Releases and run it.
