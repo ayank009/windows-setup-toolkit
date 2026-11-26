@@ -4,11 +4,11 @@
 
     { "id": "directx", "name": "DirectX Redistributable", "category": "core", "oneclick": true, "order": 1, "depends_on": [],
       "source": "bundled", "path": "https://github.com/ayank009/windows-setup-toolkit/releases/download/v1.0.0/dxwsetup.exe",
-      "note": "Keep the dsetup*.dll, dxupdate.*, dxwsetup.cif/.inf files in the same folder — dxwsetup.exe needs them alongside it." },
+      "note": "Keep the dsetup*.dll, dxupdate.*, dxwsetup.cif/.inf files in the same folder — dxwsetup.exe needs them alongside it (all uploaded in v1.0.0 release)." },
 
     { "id": "vcredist_legacy", "name": "VC++ Redistributables 2005-2015 (x86+x64)", "category": "core", "oneclick": true, "order": 2, "depends_on": [],
       "source": "bundled", "path": "https://github.com/ayank009/windows-setup-toolkit/releases/download/v1.0.0/install_all.bat",
-      "note": "This bat silently runs all 12 vcredist200X exes in that same folder — keep them together." },
+      "note": "This bat silently runs all 12 vcredist200X exes in that same folder — keep them together (all uploaded in v1.0.0 release)." },
 
     { "id": "vcredist_latest_x64", "name": "VC++ Redistributable x64 (latest)", "category": "core", "oneclick": true, "order": 3, "depends_on": [],
       "source": "bundled", "path": "https://github.com/ayank009/windows-setup-toolkit/releases/download/v1.0.0/VC_redist.x64.exe" },
@@ -26,11 +26,11 @@
       ] },
 
     { "id": "win11_delay_fix", "name": "Windows 11 Delay Fix (registry tweak)", "category": "core", "oneclick": true, "order": 6, "depends_on": [],
-      "source": "bundled", "path": "https://github.com/ayank009/windows-setup-toolkit/releases/download/v1.0.0/windows%2011%20delay%20fix.reg",
+      "source": "bundled", "path": "https://github.com/ayank009/windows-setup-toolkit/releases/download/v1.0.0/windows.11.delay.fix.reg",
       "note": "Found in your folder but never discussed before — confirm you want this applied automatically; flip oneclick to false if not." },
 
     { "id": "hypervdisable", "name": "Hyper-V Disabler", "category": "core", "oneclick": true, "order": 7, "depends_on": [],
-      "source": "bundled", "path": "https://github.com/ayank009/windows-setup-toolkit/releases/download/v1.0.0/Hyper%20v%20Disabaler.exe" },
+      "source": "bundled", "path": "https://github.com/ayank009/windows-setup-toolkit/releases/download/v1.0.0/Hyper.v.Disabaler.exe" },
 
     { "id": "coreisolation", "name": "Core Isolation / Memory Integrity Off", "category": "core", "oneclick": true, "order": 8, "depends_on": [],
       "source": "script", "note": "Registry toggle, no installer file needed (HypervisorEnforcedCodeIntegrity -> 0)." },
@@ -39,7 +39,7 @@
       "source": "script", "note": "Run via PSWindowsUpdate module, no file." },
 
     { "id": "driverbooster", "name": "Driver Booster 14 + License Key", "category": "drivers", "oneclick": true, "order": 10, "depends_on": ["windowsupdate"],
-      "source": "bundled", "path": "https://github.com/ayank009/windows-setup-toolkit/releases/download/v1.0.0/driver_booster_setup.exe", "key_path": "https://github.com/ayank009/windows-setup-toolkit/releases/download/v1.0.0/Driver%20booster%2014%20key.txt", "key": "3C24A-A2DE8-05C8E-B9A4D" },
+      "source": "bundled", "path": "https://github.com/ayank009/windows-setup-toolkit/releases/download/v1.0.0/driver_booster_setup.exe", "key_path": "https://github.com/ayank009/windows-setup-toolkit/releases/download/v1.0.0/Driver.booster.14.key.txt", "key": "3C24A-A2DE8-05C8E-B9A4D" },
 
     { "id": "driverbooster_scan", "name": "Driver Booster Scan + Auto-Install All Drivers", "category": "drivers", "oneclick": true, "order": 11, "depends_on": ["driverbooster"],
       "source": "script" },
@@ -60,36 +60,37 @@
       "source": "bundled", "path": "https://github.com/ayank009/windows-setup-toolkit/releases/download/v1.0.0/vlc-media-player-3-0-20.exe" },
 
     { "id": "webview2_whatsapp_fix", "name": "WebView2 Runtime (fixes WhatsApp blank screen)", "category": "apps", "oneclick": true, "order": 17, "depends_on": [],
-      "source": "bundled", "path": "https://github.com/ayank009/windows-setup-toolkit/releases/download/v1.0.0/whatsapp%20install_webview2.bat" },
+      "source": "bundled", "path": "https://github.com/ayank009/windows-setup-toolkit/releases/download/v1.0.0/whatsapp.install_webview2.bat" },
 
     { "id": "windows_repair_scan", "name": "Windows System Repair Scan (DISM + SFC)", "category": "manual", "oneclick": false, "order": 18, "depends_on": [],
-      "source": "bundled", "path": "https://github.com/ayank009/windows-setup-toolkit/releases/download/v1.0.0/Windows_Repair%20Scan.bat",
+      "source": "bundled", "path": "https://github.com/ayank009/windows-setup-toolkit/releases/download/v1.0.0/Windows_Repair.Scan.bat",
       "note": "Takes 10-15+ min; defaulted to manual since a fresh reset rarely needs it. Flip to oneclick if you want it always run." },
 
     { "id": "defender_control", "name": "Defender Control (AV disable toggle)", "category": "manual", "oneclick": false, "order": 19, "depends_on": [],
-      "source": "bundled", "path": "https://github.com/ayank009/windows-setup-toolkit/releases/download/v1.0.0/Defender%20CONTROL%20rar%20pass%201.7z", "extract_password": "1",
+      "source": "bundled", "path": "https://github.com/ayank009/windows-setup-toolkit/releases/download/v1.0.0/Defender.CONTROL.rar.pass.1.7z", "extract_password": "1",
       "note": "Never auto-run. User-triggered only." },
 
     { "id": "msiapp_player", "name": "MSI App Player", "version": "5.22.75.6322", "category": "manual", "oneclick": false, "order": 20, "depends_on": [],
-      "source": "bundled", "path": "https://github.com/ayank009/windows-setup-toolkit/releases/download/v1.0.0/Msi%20BlueStacksMicroInstaller_5.22.75.6322_native.exe",
+      "source": "bundled", "path": "https://github.com/ayank009/windows-setup-toolkit/releases/download/v1.0.0/Msi.BlueStacksMicroInstaller_5.22.75.6322_native.exe",
       "support_file": "https://github.com/ayank009/windows-setup-toolkit/releases/download/v1.0.0/opengl32.dll" },
 
     { "id": "bluestacks", "name": "BlueStacks", "version": "5.22.75.2109", "category": "manual", "oneclick": false, "order": 21, "depends_on": [],
-      "source": "bundled", "path": "https://github.com/ayank009/windows-setup-toolkit/releases/download/v1.0.0/Bluestacks%205.22.75.2109%20Emulator%20P64%20(1).exe" },
+      "source": "bundled", "path": "https://github.com/ayank009/windows-setup-toolkit/releases/download/v1.0.0/Bluestacks.5.22.75.2109.Emulator.P64.1.exe" },
 
     { "id": "gpu_hw_decode_driver", "name": "GPU Hardware Decoding Driver (40-series compatible, NVIDIA 537.58 WHQL)", "category": "manual", "oneclick": false, "order": 22, "depends_on": [],
-      "source": "bundled", "path": "https://github.com/ayank009/windows-setup-toolkit/releases/download/v1.0.0/hardware%20decoding%20bluestacks%20and%20msi%20graphics%20card%20versio%20537.58-desktop-win10-win11-64bit-international-dch-whql.exe" },
+      "source": "bundled", "path": "https://github.com/ayank009/windows-setup-toolkit/releases/download/v1.0.0/hardware.decoding.bluestacks.and.msi.graphics.card.versio.537.58-desktop-win10-win11-64bit-international-dch-whql.exe" },
 
     { "id": "freefire_manual_tool", "name": "Free Fire - MSI Location Tool", "category": "manual", "oneclick": false, "auto_run": false, "order": 23, "depends_on": [],
-      "source": "bundled", "path": "https://github.com/ayank009/windows-setup-toolkit/releases/download/v1.0.0/Msi%20Location%20Run%20Manully%20Just%20Download.exe",
+      "source": "bundled", "path": "https://github.com/ayank009/windows-setup-toolkit/releases/download/v1.0.0/Msi.Location.Run.Manully.Just.Download.exe",
       "note": "Download/store only. Must never be wired into any auto-run or one-click sequence." },
 
     { "id": "razer_synapse", "name": "Razer Synapse", "category": "manual", "oneclick": false, "order": 24, "depends_on": [],
-      "source": "winget", "package": "RazerInc.RazerInstaller.Synapse3" },
+      "source": "winget", "package": "RazerInc.RazerInstaller.Synapse4",
+      "note": "Latest Razer Synapse 4 via winget (for legacy Synapse 3 hardware, use RazerInc.RazerInstaller.Synapse3)." },
 
     { "id": "razer_71_surround", "name": "Razer 7.1 Surround Sound", "category": "manual", "oneclick": false, "order": 25, "depends_on": [],
-      "source": "official_link", "url": "https://www.razer.com/ics/7.1-surround-sound",
-      "note": "No winget package. Requires hardware activation code bundled with eligible Razer headset." },
+      "source": "official_link", "url": "https://dl.razerzone.com/software/RazerSurroundSound/RazerSurroundSoundInstaller.exe",
+      "note": "No winget package. Official direct installer from https://www.razer.com/71-surround-sound (requires Razer ID + headset activation code)." },
 
     { "id": "antigravity_app", "name": "Antigravity", "category": "manual", "oneclick": false, "order": 26, "depends_on": [],
       "source": "winget", "package": "Google.Antigravity" },
@@ -98,13 +99,15 @@
       "source": "winget", "package": "TradingView.TradingViewDesktop" },
 
     { "id": "freebuf_app", "name": "FreeBuf", "category": "manual", "oneclick": false, "order": 28, "depends_on": [],
-      "source": "official_link", "url": "https://www.freebuf.com",
-      "note": "FreeBuf.COM is a web-based cybersecurity portal with no standalone desktop installer — this points to the official site. Update url if you meant a different app." },
+      "source": "official_link", "url": "https://freebuff.com/#downloads",
+      "note": "Points to Freebuff Desktop (free AI coding app for Windows). Note: FreeBuf.COM (https://www.freebuf.com) is a web-only security portal with no desktop installer." },
 
     { "id": "whatsapp", "name": "WhatsApp", "category": "manual", "oneclick": false, "order": 29, "depends_on": [],
-      "source": "winget", "package": "WhatsApp.WhatsApp" },
+      "source": "winget", "package": "9NKSQGP7F2NH",
+      "note": "Official Microsoft Store package via winget." },
 
     { "id": "whatsapp_beta", "name": "WhatsApp Beta", "category": "manual", "oneclick": false, "order": 30, "depends_on": [],
-      "source": "winget", "package": "WhatsApp.WhatsApp.Beta" }
+      "source": "winget", "package": "9NBDXK71NK08",
+      "note": "Official Microsoft Store package via winget." }
   ]
 }
